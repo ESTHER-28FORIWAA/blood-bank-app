@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="LifeLink connects blood donors and patients for fast emergency support." />
+    <title>LifeLink | Blood Donation Management</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a class="logo" href="#home">
+          <span class="logo-icon">❤</span>
+          <span>LifeLink</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#donate">Donate Blood</a>
+          <a href="#request">Request Blood</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="nav-cta" href="#request">Request Help</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Emergency blood access made simple</p>
+            <h1>Give Blood. Save Lives. Become Someone's Lifeline.</h1>
+            <p>
+              LifeLink helps hospitals, patients, and families connect with verified donors quickly during critical moments. Every donation can make a life-saving difference.
+            </p>
+            <div class="hero-actions">
+              <a class="btn-primary" href="#donate">Become a Donor</a>
+              <a class="btn-secondary" href="#request">Request Blood</a>
+            </div>
+            <div class="hero-badges">
+              <span class="badge">Verified donors</span>
+              <span class="badge">Fast emergency support</span>
+              <span class="badge">Community-first platform</span>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <strong>12k+</strong>
+                <span>Registered Donors</span>
+              </div>
+              <div class="stat-card">
+                <strong>4.8k</strong>
+                <span>Lives Saved</span>
+              </div>
+              <div class="stat-card">
+                <strong>3.2k</strong>
+                <span>Blood Requests Fulfilled</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-visual">
+              <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80" alt="Healthcare team assisting a patient" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Problem & Solution</span>
+            <h2>Bridging the gap between urgent need and life-saving support</h2>
+            <p>Blood shortages and delayed matching can be deadly. LifeLink creates a centralized, digital bridge between donors and those who need help.</p>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <h3>Problem</h3>
+              <ul class="list">
+                <li>Difficulty finding available blood donors during emergencies.</li>
+                <li>Delays in accessing compatible blood for critical patients.</li>
+                <li>Lack of a centralized system to connect donors and hospitals efficiently.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Solution</h3>
+              <ul class="list">
+                <li>A digital platform that connects donors and recipients instantly.</li>
+                <li>Quick search based on blood group and location.</li>
+                <li>Simple donor registration and emergency blood request flow.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="donate">
+        <div class="container content-grid">
+          <div class="form-card">
+            <div class="section-heading" style="margin-bottom: 1.5rem; text-align: left; max-width: none;">
+              <span class="eyebrow">Donor Registration</span>
+              <h2>Register as a Blood Donor</h2>
+              <p>Join our network of voluntary donors and help save lives in your community.</p>
+            </div>
+            <form id="donor-form">
+              <div class="form-row">
+                <div>
+                  <label for="full-name">Full Name</label>
+                  <input id="full-name" name="full-name" type="text" placeholder="Your full name" required />
+                </div>
+                <div>
+                  <label for="age">Age</label>
+                  <input id="age" name="age" type="number" min="18" max="65" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div>
+                  <label for="gender">Gender</label>
+                  <select id="gender" name="gender" required>
+                    <option value="">Select</option>
+                    <option>Female</option>
+                    <option>Male</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="blood-group">Blood Group</label>
+                  <select id="blood-group" name="blood-group" required>
+                    <option value="">Select</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div>
+                  <label for="phone">Phone Number</label>
+                  <input id="phone" name="phone" type="tel" placeholder="e.g. +234 800 0000" required />
+                </div>
+                <div>
+                  <label for="email">Email Address</label>
+                  <input id="email" name="email" type="email" placeholder="you@example.com" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div>
+                  <label for="location">Location</label>
+                  <input id="location" name="location" type="text" placeholder="City or district" required />
+                </div>
+                <div>
+                  <label for="last-donation">Last Donation Date</label>
+                  <input id="last-donation" name="last-donation" type="date" required />
+                </div>
+              </div>
+              <div>
+                <label for="health-status">Health Status</label>
+                <input id="health-status" name="health-status" type="text" placeholder="Fit and healthy" required />
+              </div>
+              <button class="btn-primary" type="submit">Register as a Donor</button>
+              <p class="form-message" aria-live="polite"></p>
+            </form>
+          </div>
+          <div class="info-card">
+            <h3>Why Donate?</h3>
+            <p>Voluntary donations strengthen hospital stocks and reduce pressure during emergencies.</p>
+            <ul class="list">
+              <li>Helps maintain a reliable blood supply.</li>
+              <li>Supports patients with surgery, trauma, and cancer care.</li>
+              <li>Builds healthy, compassionate communities.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="request">
+        <div class="container content-grid">
+          <div class="form-card">
+            <div class="section-heading" style="margin-bottom: 1.5rem; text-align: left; max-width: none;">
+              <span class="eyebrow">Blood Request</span>
+              <h2>Submit a Blood Request</h2>
+              <p>Notify our care network quickly so the right compatible blood can be coordinated.</p>
+            </div>
+            <form id="request-form">
+              <div class="form-row">
+                <div>
+                  <label for="patient-name">Patient Name</label>
+                  <input id="patient-name" name="patient-name" type="text" required />
+                </div>
+                <div>
+                  <label for="required-blood-group">Required Blood Group</label>
+                  <select id="required-blood-group" name="required-blood-group" required>
+                    <option value="">Select</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div>
+                  <label for="hospital-name">Hospital Name</label>
+                  <input id="hospital-name" name="hospital-name" type="text" required />
+                </div>
+                <div>
+                  <label for="request-location">Location</label>
+                  <input id="request-location" name="request-location" type="text" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div>
+                  <label for="contact-info">Contact Information</label>
+                  <input id="contact-info" name="contact-info" type="text" required />
+                </div>
+                <div>
+                  <label for="emergency-level">Emergency Level</label>
+                  <select id="emergency-level" name="emergency-level" required>
+                    <option value="">Select</option>
+                    <option>Critical</option>
+                    <option>High</option>
+                    <option>Moderate</option>
+                  </select>
+                </div>
+              </div>
+              <button class="btn-primary" type="submit">Submit Blood Request</button>
+              <p class="form-message" aria-live="polite"></p>
+            </form>
+          </div>
+          <div class="info-card">
+            <h3>How requests work</h3>
+            <p>Once submitted, our team prioritizes urgent requests and matches them with nearby compatible donors.</p>
+            <ul class="list">
+              <li>Fast response for emergencies.</li>
+              <li>Location-aware donor matching.</li>
+              <li>Support from hospital coordinators.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Compatibility Guide</span>
+            <h2>Blood compatibility at a glance</h2>
+            <p>Understanding compatibility helps donors and recipients find the best match quickly.</p>
+          </div>
+          <div class="table-card">
+            <table>
+              <thead>
+                <tr>
+                  <th>Blood Group</th>
+                  <th>Compatible Donors</th>
+                  <th>Compatible Recipients</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>A+</td><td>A+, A-, O+, O-</td><td>A+, AB+</td></tr>
+                <tr><td>A-</td><td>A-, O-</td><td>A+, A-, AB+, AB-</td></tr>
+                <tr><td>B+</td><td>B+, B-, O+, O-</td><td>B+, AB+</td></tr>
+                <tr><td>B-</td><td>B-, O-</td><td>B+, B-, AB+, AB-</td></tr>
+                <tr><td>AB+</td><td>All groups</td><td>AB+</td></tr>
+                <tr><td>AB-</td><td>AB-, A-, B-, O-</td><td>AB+, AB-</td></tr>
+                <tr><td>O+</td><td>O+, O-</td><td>O+, A+, B+, AB+</td></tr>
+                <tr><td>O-</td><td>O-</td><td>All groups</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="emergency-card">
+            <div>
+              <span class="eyebrow" style="background: rgba(255,255,255,0.16); color: #fff;">Emergency Help</span>
+              <h3>Need Blood Urgently?</h3>
+              <p>Our response team is ready to assist with critical requests and immediate donor coordination.</p>
+            </div>
+            <div class="emergency-actions">
+              <a class="btn-ghost" href="tel:+2348000000000">Emergency Contact</a>
+              <a class="btn-secondary" href="#request">Request Blood</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">About LifeLink</span>
+            <h2>Mission, vision, and community impact</h2>
+            <p>LifeLink exists to make blood donation more accessible, reliable, and life-saving.</p>
+          </div>
+          <div class="about-grid">
+            <div class="about-card">
+              <h3>Mission</h3>
+              <p>To create a safe, efficient, and compassionate way for communities to connect donors with need.</p>
+            </div>
+            <div class="about-card">
+              <h3>Vision</h3>
+              <p>To ensure every emergency has timely access to compatible blood and a dependable support network.</p>
+            </div>
+            <div class="about-card">
+              <h3>Why It Matters</h3>
+              <p>Voluntary donation strengthens healthcare systems and safeguards vulnerable patients in every region.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-card">
+            <div class="section-heading" style="margin-bottom: 1.4rem; text-align: left; max-width: none;">
+              <span class="eyebrow">Contact Us</span>
+              <h2>Reach out for support</h2>
+              <p>Whether you want to volunteer, request help, or learn more, the LifeLink team is ready to assist.</p>
+            </div>
+            <div class="contact-list">
+              <p><strong>Email:</strong> support@lifelink.org</p>
+              <p><strong>Phone:</strong> +234 800 000 0000</p>
+              <p><strong>Location:</strong> 12 Medical Avenue, Lagos, Nigeria</p>
+            </div>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="Instagram">i</a>
+              <a href="#" aria-label="X">x</a>
+            </div>
+          </div>
+          <div class="form-card">
+            <form id="contact-form">
+              <div>
+                <label for="contact-name">Your Name</label>
+                <input id="contact-name" name="contact-name" type="text" required />
+              </div>
+              <div>
+                <label for="contact-email">Email Address</label>
+                <input id="contact-email" name="contact-email" type="email" required />
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="How can we help you?" required></textarea>
+              </div>
+              <button class="btn-primary" type="submit">Send Message</button>
+              <p class="form-message" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div>
+          <h3>LifeLink</h3>
+          <p>Connecting donors and recipients with compassion and speed.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#donate">Donate</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
